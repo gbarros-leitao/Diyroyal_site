@@ -21,4 +21,4 @@ A construção deste site envolveu as seguintes tecnologias padrão da web:
 
 ## ⚙️ Como Executar Localmente
 
-O site não esta mais ospedado em nehums hosting.
+O site não esta mais hospedado em nehum hosting.
